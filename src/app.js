@@ -1,4 +1,5 @@
 import express from 'express';
+import errorMiddleware from './middlewares/error.middleware.js';
 
 const app = express();
 
@@ -10,5 +11,7 @@ app.get('/', (req, res) => {
         message: 'sportnest server',
     });
 });
+
+app.use(errorMiddleware);
 
 export default app;
