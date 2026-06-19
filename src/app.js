@@ -1,6 +1,8 @@
 import express from 'express';
 import errorMiddleware from './middlewares/error.middleware.js';
 
+import facilityRoute from './routers/facility.route.js';
+
 const app = express();
 
 app.use(express.json());
@@ -11,6 +13,8 @@ app.get('/', (req, res) => {
         message: 'sportnest server',
     });
 });
+
+app.use('/api/v1', facilityRoute);
 
 app.use(errorMiddleware);
 
