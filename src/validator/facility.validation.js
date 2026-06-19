@@ -21,7 +21,7 @@ const validationSchema = z.object({
         .min(0, 'Price per hour cannot be 0.')
         .positive('Price per hour cannot be negative.'),
     capacity: z.coerce
-        .numger('Capacity is required.')
+        .number('Capacity is required.')
         .min(1, 'Capacity must be at least 1 player.')
         .positive('Capacity cannot be negative.'),
     available_time_slots: z.string('Available time slots are required.'),
