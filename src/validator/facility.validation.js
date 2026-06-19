@@ -13,7 +13,9 @@ const validationSchema = z.object({
             'Swimming Pool',
             'Basketball Court',
         ],
-        'Facility type is required.'
+        {
+            message: 'Please select a valid facility type.',
+        }
     ),
     location: z.string('Location is required.'),
     price_per_hour: z.coerce
